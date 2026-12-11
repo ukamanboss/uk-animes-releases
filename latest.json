@@ -1,11 +1,11 @@
 {
-  "versionCode": 10,
-  "versionName": "1.2.7",
+  "versionCode": 11,
+  "versionName": "1.2.8",
   "apkUrl": "https://github.com/ukamanboss/uk-animes-releases/releases/latest/download/UK-ANIMES-release.apk",
-  "changelog": "v1.2.7: Fixed app relaunch crash, improved Home screen layout stability, and smoother overall performance.",
+  "changelog": "v1.2.8: Fixed Top 10 Trending rank number overlap on double-digit ranks.",
   "notice": {
-    "id": "welcome_v127",
-    "title": "UK ANIMES v1.2.7",
+    "id": "welcome_v128",
+    "title": "UK ANIMES v1.2.8",
     "message": "Enjoy a smoother, crash-free viewing experience. Join our Telegram channel for daily Hindi dubbed anime!",
     "buttonText": "Join Telegram",
     "url": "https://t.me/ukamanbossofficial"
