@@ -1,13 +1,20 @@
 {
-  "versionCode": 6,
-  "versionName": "1.2.3",
+  "versionCode": 7,
+  "versionName": "1.2.4",
   "apkUrl": "https://github.com/ukamanboss/uk-animes-releases/releases/latest/download/UK-ANIMES-release.apk",
-  "changelog": "v1.2.3: Dedicated public OTA update server connected for faster, reliable in-app updates.",
+  "changelog": "v1.2.4: UI sizing polish across Home, Grids, Detail, Player & Settings + live Adsterra support.",
   "notice": {
-    "id": "welcome_v123",
-    "title": "UK ANIMES v1.2.3",
-    "message": "In-app OTA updates are now live! Join our Telegram channel for anime requests and daily Hindi dubs.",
+    "id": "welcome_v124",
+    "title": "UK ANIMES v1.2.4",
+    "message": "UI sizing and animations polished across all screens. Join Telegram for daily Hindi dubbed anime!",
     "buttonText": "Join Telegram",
     "url": "https://t.me/ukamanbossofficial"
+  },
+  "ads": {
+    "enabled": true,
+    "bannerUrl": "",
+    "bannerHeightDp": 60,
+    "smartlinkUrl": "https://auctionr.org/4/eaa7d4e7f6557bc5c4e2e1ca5cee5ed3",
+    "cooldownMinutes": 25
   }
 }
