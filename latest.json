@@ -1,20 +1,19 @@
 {
-  "versionCode": 7,
-  "versionName": "1.2.4",
+  "versionCode": 8,
+  "versionName": "1.2.5",
   "apkUrl": "https://github.com/ukamanboss/uk-animes-releases/releases/latest/download/UK-ANIMES-release.apk",
-  "changelog": "v1.2.4: UI sizing polish across Home, Grids, Detail, Player & Settings + live Adsterra support.",
+  "changelog": "v1.2.5: Clean 320x50 Adsterra banner ad integration, removed popup smartlinks, and responsive grid polish.",
   "notice": {
-    "id": "welcome_v124",
-    "title": "UK ANIMES v1.2.4",
-    "message": "UI sizing and animations polished across all screens. Join Telegram for daily Hindi dubbed anime!",
+    "id": "welcome_v125",
+    "title": "UK ANIMES v1.2.5",
+    "message": "Enjoy smooth, interruption-free playback! Join our Telegram channel for daily Hindi dubbed anime.",
     "buttonText": "Join Telegram",
     "url": "https://t.me/ukamanbossofficial"
   },
   "ads": {
     "enabled": true,
-    "bannerUrl": "",
-    "bannerHeightDp": 60,
-    "smartlinkUrl": "https://auctionr.org/4/eaa7d4e7f6557bc5c4e2e1ca5cee5ed3",
-    "cooldownMinutes": 25
+    "bannerKey": "a629ff0d6c171405f93af918f3fe22e8",
+    "bannerScriptUrl": "https://bauval.org/22/a629ff0d6c171405f93af918f3fe22e8",
+    "bannerHeightDp": 54
   }
 }
