@@ -1,12 +1,12 @@
 {
-  "versionCode": 8,
-  "versionName": "1.2.5",
+  "versionCode": 9,
+  "versionName": "1.2.6",
   "apkUrl": "https://github.com/ukamanboss/uk-animes-releases/releases/latest/download/UK-ANIMES-release.apk",
-  "changelog": "v1.2.5: Clean 320x50 Adsterra banner ad integration, removed popup smartlinks, and responsive grid polish.",
+  "changelog": "v1.2.6: Refreshed UI polish, smoother 120Hz scrolling & transitions, faster episode loading, improved player controls, and overall performance optimizations.",
   "notice": {
-    "id": "welcome_v125",
-    "title": "UK ANIMES v1.2.5",
-    "message": "Enjoy smooth, interruption-free playback! Join our Telegram channel for daily Hindi dubbed anime.",
+    "id": "welcome_v126",
+    "title": "UK ANIMES v1.2.6",
+    "message": "Enjoy a smoother, faster viewing experience with refreshed UI animations. Join our Telegram channel for daily Hindi dubbed anime!",
     "buttonText": "Join Telegram",
     "url": "https://t.me/ukamanbossofficial"
   },
