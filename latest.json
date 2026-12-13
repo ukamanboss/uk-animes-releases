@@ -1,12 +1,12 @@
 {
-  "versionCode": 15,
-  "versionName": "1.3.2",
+  "versionCode": 16,
+  "versionName": "1.4.0",
   "apkUrl": "https://github.com/ukamanboss/uk-animes-releases/releases/latest/download/UK-ANIMES-release.apk",
-  "changelog": "v1.3.2: Upgraded Liquid Glass episodes drawer, refined player HUD positioning, and smoother Home UI interactions.",
+  "changelog": "v1.4.0: Full-app Unified Liquid Glass UI overhaul across every screen, card, drawer, and dialog, with smoother scrolling and high-refresh-rate animations.",
   "notice": {
-    "id": "welcome_v132",
-    "title": "UK ANIMES v1.3.2",
-    "message": "A new Liquid Glass UI polish update is live with a cleaner episodes drawer and smoother Home & player experience. Join our Telegram channel for daily Hindi dubbed anime!",
+    "id": "welcome_v140",
+    "title": "UK ANIMES v1.4.0",
+    "message": "Every screen, card, popup, and player overlay has been upgraded to our Unified Liquid Glass design with smoother scrolling and refined animations. Join our Telegram channel for daily Hindi dubbed anime!",
     "buttonText": "Join Telegram",
     "url": "https://t.me/ukamanbossofficial"
   },
