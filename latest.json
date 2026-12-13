@@ -1,12 +1,12 @@
 {
-  "versionCode": 11,
-  "versionName": "1.2.8",
+  "versionCode": 12,
+  "versionName": "1.2.9",
   "apkUrl": "https://github.com/ukamanboss/uk-animes-releases/releases/latest/download/UK-ANIMES-release.apk",
-  "changelog": "v1.2.8: Fixed Top 10 Trending rank number overlap on double-digit ranks.",
+  "changelog": "v1.2.9: Added Bluetooth earphone Play/Pause controls (MediaSession), Hybrid Liquid Glass UI polish, and smoother fast-scrolling performance.",
   "notice": {
-    "id": "welcome_v128",
-    "title": "UK ANIMES v1.2.8",
-    "message": "Enjoy a smoother, crash-free viewing experience. Join our Telegram channel for daily Hindi dubbed anime!",
+    "id": "welcome_v129",
+    "title": "UK ANIMES v1.2.9",
+    "message": "Now with Bluetooth Play/Pause support and upgraded Hybrid Liquid Glass UI. Join our Telegram channel for daily Hindi dubbed anime!",
     "buttonText": "Join Telegram",
     "url": "https://t.me/ukamanbossofficial"
   },
