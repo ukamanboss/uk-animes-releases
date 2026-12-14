@@ -1,12 +1,12 @@
 {
-  "versionCode": 19,
-  "versionName": "1.4.3",
+  "versionCode": 20,
+  "versionName": "1.4.4",
   "apkUrl": "https://github.com/ukamanboss/uk-animes-releases/releases/latest/download/UK-ANIMES-release.apk",
-  "changelog": "v1.4.3: Tightened network security defaults, refined Liquid Glass player experience, and improved full-episode stream reliability.",
+  "changelog": "v1.4.4: Strict selected dub audio track locking and smoother playback consistency across episodes.",
   "notice": {
-    "id": "welcome_v143",
-    "title": "UK ANIMES v1.4.3",
-    "message": "A new stability and Liquid Glass polish update is live. Join our Telegram channel for daily Hindi dubbed anime!",
+    "id": "welcome_v144",
+    "title": "UK ANIMES v1.4.4",
+    "message": "Playback audio track locking and smoothness improvements are now live. Join our Telegram channel for daily Hindi dubbed anime!",
     "buttonText": "Join Telegram",
     "url": "https://t.me/ukamanbossofficial"
   },
