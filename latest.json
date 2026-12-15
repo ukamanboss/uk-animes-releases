@@ -1,12 +1,12 @@
 {
-  "versionCode": 20,
-  "versionName": "1.4.4",
+  "versionCode": 21,
+  "versionName": "1.4.5",
   "apkUrl": "https://github.com/ukamanboss/uk-animes-releases/releases/latest/download/UK-ANIMES-release.apk",
-  "changelog": "v1.4.4: Strict selected dub audio track locking and smoother playback consistency across episodes.",
+  "changelog": "v1.4.5: Strict Anime, Movies & Web Series filter with adult and non-video content blocking.",
   "notice": {
-    "id": "welcome_v144",
-    "title": "UK ANIMES v1.4.4",
-    "message": "Playback audio track locking and smoothness improvements are now live. Join our Telegram channel for daily Hindi dubbed anime!",
+    "id": "welcome_v145",
+    "title": "UK ANIMES v1.4.5",
+    "message": "Strict content filter update is live! Join our Telegram channel for daily Hindi dubbed anime.",
     "buttonText": "Join Telegram",
     "url": "https://t.me/ukamanbossofficial"
   },
