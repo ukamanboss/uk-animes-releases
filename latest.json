@@ -1,12 +1,12 @@
 {
-  "versionCode": 21,
-  "versionName": "1.4.5",
+  "versionCode": 22,
+  "versionName": "1.4.6",
   "apkUrl": "https://github.com/ukamanboss/uk-animes-releases/releases/latest/download/UK-ANIMES-release.apk",
-  "changelog": "v1.4.5: Strict Anime, Movies & Web Series filter with adult and non-video content blocking.",
+  "changelog": "v1.4.6: Stronger adult, 18+, softcore studio & abusive content blocker with leetspeak normalization and cached feed filtering.",
   "notice": {
-    "id": "welcome_v145",
-    "title": "UK ANIMES v1.4.5",
-    "message": "Strict content filter update is live! Join our Telegram channel for daily Hindi dubbed anime.",
+    "id": "welcome_v146",
+    "title": "UK ANIMES v1.4.6",
+    "message": "Enhanced 18+ and abuse content protection is now live!",
     "buttonText": "Join Telegram",
     "url": "https://t.me/ukamanbossofficial"
   },
