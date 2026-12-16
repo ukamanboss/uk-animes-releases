@@ -1,12 +1,12 @@
 {
-  "versionCode": 23,
-  "versionName": "1.4.7",
+  "versionCode": 24,
+  "versionName": "1.4.8",
   "apkUrl": "https://github.com/ukamanboss/uk-animes-releases/releases/latest/download/UK-ANIMES-release.apk",
-  "changelog": "v1.4.7: Upgraded optical Liquid Glass UI with specular caustic sheen, Fresnel rims, and floating liquid-ruby navigation dock.",
+  "changelog": "v1.4.8: VibeX-style draggable & sliding Liquid Glass bottom dock with live lens magnification, chromatic refraction rim, and crisper obsidian glass cards.",
   "notice": {
-    "id": "welcome_v147",
-    "title": "UK ANIMES v1.4.7",
-    "message": "New upgraded Liquid Glass UI is now live! Enjoy smoother optical depth and glass navigation.",
+    "id": "welcome_v148",
+    "title": "UK ANIMES v1.4.8",
+    "message": "Interactive sliding Liquid Glass navigation bar is now live! Drag or tap across tabs to feel the liquid glass lens.",
     "buttonText": "Join Telegram",
     "url": "https://t.me/ukamanbossofficial"
   },
