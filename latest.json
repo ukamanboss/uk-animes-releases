@@ -1,12 +1,12 @@
 {
-  "versionCode": 25,
-  "versionName": "1.5.0",
+  "versionCode": 26,
+  "versionName": "1.5.1",
   "apkUrl": "https://github.com/ukamanboss/uk-animes-releases/releases/latest/download/UK-ANIMES-release.apk",
-  "changelog": "v1.5.0: True hardware GPU Liquid Glass with live RenderEffect backdrop blur, AGSL refractive droplet lens, crisp obsidian cards, and zero-ghosting instant tab switching.",
+  "changelog": "v1.5.1: VIP 1080p DASH Stream Engine (CloudFront & Edge-Cache), Anti-Throttle Fast CDN Auto-Retry, Geo-Block Bypass, Upgraded Subtitles, and HD Backup Streams.",
   "notice": {
-    "id": "welcome_v150",
-    "title": "UK ANIMES v1.5.0",
-    "message": "True GPU Liquid Glass is live! Posters now blur behind the dock and bend inside the refractive sliding glass droplet.",
+    "id": "welcome_v151",
+    "title": "UK ANIMES v1.5.1",
+    "message": "VIP 1080p DASH streaming & Fast CDN anti-throttle engine is now live! Enjoy higher quality playback and smoother buffering.",
     "buttonText": "Join Telegram",
     "url": "https://t.me/ukamanbossofficial"
   },
