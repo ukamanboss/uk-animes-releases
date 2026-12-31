@@ -1,12 +1,12 @@
 {
-  "versionCode": 27,
-  "versionName": "1.5.2",
+  "versionCode": 28,
+  "versionName": "1.5.3",
   "apkUrl": "https://github.com/ukamanboss/uk-animes-releases/releases/latest/download/UK-ANIMES-release.apk",
-  "changelog": "v1.5.2: Fixed 'No playable streams found' bug caused by unverified anti-throttle retries, improved 1080p withheld-link geo-unlocker, and hardened episode/season loading.",
+  "changelog": "v1.5.3: Liquid Glass UI refinements, smoother navigation bar animations, and cleaner visual polish across screens.",
   "notice": {
-    "id": "welcome_v152",
-    "title": "UK ANIMES v1.5.2",
-    "message": "Fixed stream playback & episode loading bugs, and improved 1080p HD direct stream unlocking.",
+    "id": "welcome_v153",
+    "title": "UK ANIMES v1.5.3",
+    "message": "Enjoy refined Liquid Glass UI, smoother animations, and an even cleaner viewing experience.",
     "buttonText": "Join Telegram",
     "url": "https://t.me/ukamanbossofficial"
   },
