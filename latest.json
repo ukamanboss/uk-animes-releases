@@ -1,12 +1,12 @@
 {
-  "versionCode": 28,
-  "versionName": "1.5.3",
+  "versionCode": 29,
+  "versionName": "1.5.4",
   "apkUrl": "https://github.com/ukamanboss/uk-animes-releases/releases/latest/download/UK-ANIMES-release.apk",
-  "changelog": "v1.5.3: Liquid Glass UI refinements, smoother navigation bar animations, and cleaner visual polish across screens.",
+  "changelog": "v1.5.4: Polished Settings layout spacing, smoother Liquid Glass transitions, and overall UI refinements.",
   "notice": {
-    "id": "welcome_v153",
-    "title": "UK ANIMES v1.5.3",
-    "message": "Enjoy refined Liquid Glass UI, smoother animations, and an even cleaner viewing experience.",
+    "id": "welcome_v154",
+    "title": "UK ANIMES v1.5.4",
+    "message": "Updated Liquid Glass UI spacing, smoother scrolling, and visual polish across the app.",
     "buttonText": "Join Telegram",
     "url": "https://t.me/ukamanbossofficial"
   },
